@@ -1,4 +1,5 @@
 - Start new project
+- Add StreamingServices project
 - Install Newtonsoft.Json nuget: Install-Package Newtonsoft.Json -Version 11.0.2
 
 ```
